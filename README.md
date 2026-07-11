@@ -2,11 +2,10 @@
 
 ## Overview
 
-This repository contains my journey of learning Advance Data Structures, Algorithms, Competitive Programming, and Problem Solving. The goal is to build advance problem-solving skills, improve algorithmic thinking, and for technical interviews.
+This repository contains my journey of learning Advance Data Structures, Algorithms. The goal is to build advance problem-solving skills, improve algorithmic thinking, and for technical interviews.
 
-The repository is organized into two main sections:
+The repository is organized into:
 
-- Competitive Programming
 - Topic-wise Data Structures & Algorithms
 
 ---
@@ -15,13 +14,7 @@ The repository is organized into two main sections:
 
 ```
 Data-Structure-and-Algorithm-DSA
-│
-├── Competitive Programming
-│   ├── Codeforces
-│   ├── LeetCode
-│   └── CodeChef
-│
-└── Topic Wise DSA
+ Topic Wise DSA
     ├── Arrays
     ├── Strings
     ├── Linked List
