@@ -6,36 +6,11 @@ This repository contains my journey of learning Advance Data Structures, Algorit
 
 The repository is organized into:
 
-- Topic-wise Data Structures & Algorithms
+- Pattern-wise Data Structures & Algorithms
 
 ---
 
-## Repository Structure
 
-```
-Data-Structure-and-Algorithm-DSA
- Topic Wise DSA
-    ├── Arrays
-    ├── Strings
-    ├── Linked List
-    ├── Stack
-    ├── Queue
-    ├── Trees
-    ├── Binary Search Tree
-    ├── Heap
-    ├── Hashing
-    ├── Recursion
-    ├── Backtracking
-    ├── Binary Search
-    ├── Sorting
-    ├── Searching
-    ├── Greedy
-    ├── Graph
-    ├── Dynamic Programming
-    └── More Topics
-```
-
----
 
 ## Competitive Programming
 
@@ -51,33 +26,6 @@ Each solution focuses on writing clean, efficient, and well-structured code whil
 
 ---
 
-## Topic-wise DSA
-
-Each topic contains implementations, practice problems, and explanations to strengthen core DSA concepts.
-
-Topics include:
-
-- Arrays
-- Strings
-- Linked List
-- Stack
-- Queue
-- Trees
-- Binary Search Tree
-- Heap
-- Hashing
-- Recursion
-- Backtracking
-- Binary Search
-- Sorting
-- Searching
-- Greedy Algorithms
-- Graph Algorithms
-- Dynamic Programming
-
-More topics will be added as the learning journey continues.
-
----
 
 
 ## Goals
